@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "eccentric": {
+      "type": "http",
+      "url": "https://www.lifteccentric.app/api/mcp"
+    }
+  }
+}

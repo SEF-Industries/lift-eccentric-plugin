@@ -1,0 +1,34 @@
+# Eccentric for Claude Code
+
+This plugin connects Claude Code to an Eccentric account through Eccentric's remote MCP server
+and provides skills for reviewing logged workouts, managing sessions, and building training plans.
+
+## Install from source
+
+Clone this repository, then load the plugin directory:
+
+```bash
+git clone https://github.com/SEF-Industries/lift-eccentric-plugin.git
+claude --plugin-dir ./lift-eccentric-plugin
+```
+
+Inside Claude Code, run `/plugin` to approve the Eccentric MCP server and complete OAuth when
+prompted. The included skills are available under the `eccentric` namespace:
+
+- `/eccentric:eccentric-review-workouts`
+- `/eccentric:eccentric-manage-workouts`
+- `/eccentric:eccentric-build-plan`
+
+After editing the plugin, run `/reload-plugins`.
+
+Claude Code 2.1.128 or later can also load a packaged ZIP:
+
+```bash
+claude --plugin-dir ./eccentric-claude-plugin.zip
+```
+
+## Validate
+
+```bash
+claude plugin validate . --strict
+```
