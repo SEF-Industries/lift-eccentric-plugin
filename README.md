@@ -1,7 +1,7 @@
 # Eccentric for Claude Code
 
 <p align="center">
-  <img src="./assets/app-icon-256.png" alt="Eccentric" width="128" height="128">
+  <img src="./.claude-plugin/icon.png" alt="Eccentric" width="128" height="128">
 </p>
 
 This plugin connects Claude Code to an Eccentric account through Eccentric's remote MCP server
@@ -36,3 +36,9 @@ claude --plugin-dir ./eccentric-claude-plugin.zip
 ```bash
 claude plugin validate . --strict
 ```
+
+## License
+
+The standalone plugin's configuration, documentation, and bundled skills are
+available under the [MIT License](./LICENSE). SEF Industries, LLC reserves all
+rights in the Eccentric name and logo.

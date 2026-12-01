@@ -2,13 +2,15 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "eccentric",
   "displayName": "Eccentric",
-  "version": "1.0.2",
+  "version": "1.0.3",
+  "license": "MIT",
   "description": "Review logged workouts, manage training sessions, and build plans with Eccentric.",
   "author": {
     "name": "Eccentric",
     "url": "https://lifteccentric.app"
   },
   "homepage": "https://lifteccentric.app",
+  "privacyPolicyUrl": "https://www.lifteccentric.com/privacy",
   "repository": "https://github.com/scottefein/lift-eccentric",
   "keywords": [
     "fitness",
