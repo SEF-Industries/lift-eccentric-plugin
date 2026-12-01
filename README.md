@@ -36,3 +36,9 @@ claude --plugin-dir ./eccentric-claude-plugin.zip
 ```bash
 claude plugin validate . --strict
 ```
+
+## License
+
+The standalone plugin's configuration, documentation, and bundled skills are
+available under the [MIT License](./LICENSE). SEF Industries, LLC reserves all
+rights in the Eccentric name and logo.

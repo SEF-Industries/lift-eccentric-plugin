@@ -3,6 +3,7 @@
   "name": "eccentric",
   "displayName": "Eccentric",
   "version": "1.0.3",
+  "license": "MIT",
   "description": "Review logged workouts, manage training sessions, and build plans with Eccentric.",
   "author": {
     "name": "Eccentric",
